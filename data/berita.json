@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "judul": "PPID Kanwil Kemenag Aceh Raih Predikat Informatif",
+    "tanggal": "15 Oktober 2024",
+    "ringkasan": "Kanwil Kemenag Aceh berhasil meraih kategori Informatif dalam Pemeringkatan Keterbukaan Informasi Publik Tahun 2024 dengan skor 92.5.",
+    "icon": "🏆"
+  },
+  {
+    "id": 2,
+    "judul": "Pelatihan Pengelolaan Informasi Publik untuk PPID Pembantu",
+    "tanggal": "8 Oktober 2024",
+    "ringkasan": "Kanwil Kemenag Aceh menyelenggarakan pelatihan pengelolaan informasi publik bagi PPID Pembantu se-Provinsi Aceh untuk meningkatkan kualitas layanan.",
+    "icon": "📚"
+  },
+  {
+    "id": 3,
+    "judul": "Peluncuran Website PPID Terbaru dengan Fitur Lengkap",
+    "tanggal": "1 Oktober 2024",
+    "ringkasan": "Website PPID Kanwil Kemenag Aceh diluncurkan dengan tampilan baru dan fitur yang lebih lengkap untuk memudahkan akses informasi publik.",
+    "icon": "🌐"
+  },
+  {
+    "id": 4,
+    "judul": "Sosialisasi UU Keterbukaan Informasi Publik di Madrasah",
+    "tanggal": "25 September 2024",
+    "ringkasan": "PPID Kanwil Kemenag Aceh melakukan sosialisasi pentingnya keterbukaan informasi publik kepada kepala madrasah se-Aceh.",
+    "icon": "🎓"
+  },
+  {
+    "id": 5,
+    "judul": "Digitalisasi Dokumen Informasi Publik Capai 95%",
+    "tanggal": "18 September 2024",
+    "ringkasan": "Proses digitalisasi dokumen informasi publik di Kanwil Kemenag Aceh telah mencapai 95% dan ditargetkan selesai 100% akhir tahun ini.",
+    "icon": "💾"
+  },
+  {
+    "id": 6,
+    "judul": "Layanan Permohonan Informasi Kini Lebih Cepat",
+    "tanggal": "10 September 2024",
+    "ringkasan": "Dengan sistem baru, waktu pemrosesan permohonan informasi publik kini rata-rata hanya 5 hari kerja, lebih cepat dari standar 10 hari.",
+    "icon": "⚡"
+  }
+]

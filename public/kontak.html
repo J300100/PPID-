@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - PPID Kanwil Kemenag Aceh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-placeholder">
+                    <img src="images/logo-kemenag.png" alt="Logo Kemenag" style="width: 50px; height: 50px; object-fit: contain;">
+                    </div>
+                    <div class="logo-text">
+                        <h1>PPID</h1>
+                        <p>Kanwil Kemenag Aceh</p>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" id="mainNav">
+                    <a href="index.html">Beranda</a>
+                    <a href="profil.html">Profil</a>
+                    <a href="informasi.html">Informasi Publik</a>
+                    <a href="regulasi.html">Regulasi</a>
+                    <a href="layanan.html">Layanan</a>
+                    <a href="kontak.html" class="active">Kontak</a>
+                    <a href="penilaian.html">Penilaian</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Kontak Kami</h1>
+            <p>Hubungi PPID Kanwil Kemenag Aceh untuk informasi lebih lanjut</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="content-card">
+                <h2>Informasi Kontak</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin: 30px 0;">
+                    <div style="background: var(--light-green); padding: 30px; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">📍</div>
+                        <h3 style="color: var(--primary-green); margin-bottom: 10px;">Alamat Kantor</h3>
+                        <p style="color: var(--gray);">Jl. T. Nyak Arief No. 134<br>Banda Aceh, Aceh 23242<br>Indonesia</p>
+                    </div>
+                    <div style="background: var(--light-green); padding: 30px; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">📞</div>
+                        <h3 style="color: var(--primary-green); margin-bottom: 10px;">Telepon</h3>
+                        <p style="color: var(--gray);">Kantor: (0651) 23456<br>WhatsApp: 0812-3456-7890<br>Fax: (0651) 23457</p>
+                    </div>
+                    <div style="background: var(--light-green); padding: 30px; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">✉️</div>
+                        <h3 style="color: var(--primary-green); margin-bottom: 10px;">Email</h3>
+                        <p style="color: var(--gray);">PPID: ppid@aceh.kemenag.go.id<br>Umum: kanwil@aceh.kemenag.go.id<br>Aduan: aduan@aceh.kemenag.go.id</p>
+                    </div>
+                    <div style="background: var(--light-green); padding: 30px; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🕐</div>
+                        <h3 style="color: var(--primary-green); margin-bottom: 10px;">Jam Layanan</h3>
+                        <p style="color: var(--gray);">Senin - Jumat<br>08:00 - 16:00 WIB<br>Istirahat: 12:00 - 13:00 WIB</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Lokasi Kantor</h2>
+                <p style="margin-bottom: 20px;">Kantor Wilayah Kementerian Agama Provinsi Aceh berlokasi strategis di pusat kota Banda Aceh.</p>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3971.4261!2d95.3195!3d5.5483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNcKwMzInNTMuOSJOIDk1wrAxOScxMC4yIkU!5e0!3m2!1sid!2sid!4v1234567890" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Formulir Saran dan Masukan</h2>
+                <p style="margin-bottom: 30px; color: var(--gray);">Kami menghargai saran dan masukan Anda untuk meningkatkan kualitas layanan PPID Kanwil Kemenag Aceh.</p>
+                
+                <form id="saranForm">
+                    <div class="form-group">
+                        <label for="nama_saran">Nama Lengkap <span style="color: red;">*</span></label>
+                        <input type="text" id="nama_saran" name="nama" required placeholder="Masukkan nama lengkap Anda">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email_saran">Email <span style="color: red;">*</span></label>
+                        <input type="email" id="email_saran" name="email" required placeholder="contoh@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telepon_saran">Nomor Telepon</label>
+                        <input type="tel" id="telepon_saran" name="telepon" placeholder="08xxxxxxxxxx">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subjek">Subjek <span style="color: red;">*</span></label>
+                        <input type="text" id="subjek" name="subjek" required placeholder="Subjek saran/masukan Anda">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pesan">Pesan/Saran <span style="color: red;">*</span></label>
+                        <textarea id="pesan" name="pesan" required placeholder="Tuliskan saran, masukan, atau keluhan Anda" style="min-height: 150px;"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Kirim Saran</button>
+                </form>
+            </div>
+
+            <div class="content-card">
+                <h2>Media Sosial</h2>
+                <p style="margin-bottom: 20px;">Ikuti media sosial kami untuk mendapatkan informasi terkini:</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                    <a href="#" style="background: #1877f2; color: white; padding: 20px; border-radius: 8px; text-align: center; text-decoration: none; transition: all 0.3s;">
+                        <div style="font-size: 2rem; margin-bottom: 10px;">📘</div>
+                        <strong>Facebook</strong><br>
+                        <small>@KanwilKemenagAceh</small>
+                    </a>
+                    <a href="#" style="background: #e4405f; color: white; padding: 20px; border-radius: 8px; text-align: center; text-decoration: none; transition: all 0.3s;">
+                        <div style="font-size: 2rem; margin-bottom: 10px;">📷</div>
+                        <strong>Instagram</strong><br>
+                        <small>@kemenag_aceh</small>
+                    </a>
+                    <a href="#" style="background: #1da1f2; color: white; padding: 20px; border-radius: 8px; text-align: center; text-decoration: none; transition: all 0.3s;">
+                        <div style="font-size: 2rem; margin-bottom: 10px;">🐦</div>
+                        <strong>Twitter</strong><br>
+                        <small>@KemenagAceh</small>
+                    </a>
+                    <a href="#" style="background: #ff0000; color: white; padding: 20px; border-radius: 8px; text-align: center; text-decoration: none; transition: all 0.3s;">
+                        <div style="font-size: 2rem; margin-bottom: 10px;">📺</div>
+                        <strong>YouTube</strong><br>
+                        <small>Kemenag Aceh</small>
+                    </a>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Pertanyaan yang Sering Diajukan (FAQ)</h2>
+                
+                <div style="margin-top: 20px;">
+                    <div style="background: var(--light-gray); padding: 20px; border-radius: 8px; margin-bottom: 15px;">
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px;">Bagaimana cara mengajukan permohonan informasi publik?</h4>
+                        <p style="color: var(--gray);">Anda dapat mengajukan permohonan melalui formulir online di halaman Layanan, datang langsung ke kantor kami, atau mengirim surat permohonan ke alamat email PPID.</p>
+                    </div>
+
+                    <div style="background: var(--light-gray); padding: 20px; border-radius: 8px; margin-bottom: 15px;">
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px;">Berapa lama waktu pemrosesan permohonan informasi?</h4>
+                        <p style="color: var(--gray);">Waktu pemrosesan maksimal 10 hari kerja sejak permohonan diterima. Dalam kondisi tertentu, waktu dapat diperpanjang paling lama 7 hari kerja dengan pemberitahuan tertulis.</p>
+                    </div>
+
+                    <div style="background: var(--light-gray); padding: 20px; border-radius: 8px; margin-bottom: 15px;">
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px;">Apakah ada biaya untuk mengajukan permohonan informasi?</h4>
+                        <p style="color: var(--gray);">Tidak ada biaya untuk proses permohonan. Biaya hanya dikenakan untuk penggandaan dokumen dan pengiriman sesuai tarif yang berlaku.</p>
+                    </div>
+
+                    <div style="background: var(--light-gray); padding: 20px; border-radius: 8px; margin-bottom: 15px;">
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px;">Apa yang harus saya lakukan jika permohonan ditolak?</h4>
+                        <p style="color: var(--gray);">Anda dapat mengajukan keberatan kepada Atasan PPID paling lambat 30 hari kerja setelah menerima pemberitahuan penolakan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>PPID Kanwil Kemenag Aceh</h3>
+                    <p>Kantor Wilayah Kementerian Agama Provinsi Aceh adalah unit vertikal Kementerian Agama di provinsi dan membawahi beberapa kantor kementerian agama di kabupaten dan kota.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <p>📍 Jl. Tengku Abu Lam U No.9, Kp. Baru, Kec. Baiturrahman, Kota Banda Aceh, Aceh</p>
+                    <p>📞 (0651) 22442 – 22412 – 22510</p>
+                    <p>✉️ ppid@aceh.kemenag.go.id</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Jam Layanan</h4>
+                    <p>Senin - Jumat: 08:00 - 16:00 WIB</p>
+                    <p>Istirahat: 12:00 - 13:00 WIB</p>
+                    <p>Website: 24/7</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PPID Kanwil Kemenag Aceh. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

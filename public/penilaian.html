@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penilaian PPID - Kanwil Kemenag Aceh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-placeholder">
+                    <img src="images/logo-kemenag.png" alt="Logo Kemenag" style="width: 50px; height: 50px; object-fit: contain;">
+                    </div>
+                    <div class="logo-text">
+                        <h1>PPID</h1>
+                        <p>Kanwil Kemenag Aceh</p>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" id="mainNav">
+                    <a href="index.html">Beranda</a>
+                    <a href="profil.html">Profil</a>
+                    <a href="informasi.html">Informasi Publik</a>
+                    <a href="regulasi.html">Regulasi</a>
+                    <a href="layanan.html">Layanan</a>
+                    <a href="kontak.html">Kontak</a>
+                    <a href="penilaian.html" class="active">Penilaian</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Penilaian Keterbukaan Informasi Publik</h1>
+            <p>Indikator dan subindikator penilaian PPID berdasarkan Perki No. 1 Tahun 2021</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="content-card">
+                <h2>Tentang Pemeringkatan PPID</h2>
+                <p>Pemeringkatan Badan Publik dalam Pelaksanaan Keterbukaan Informasi Publik dilakukan berdasarkan Peraturan Komisi Informasi Nomor 1 Tahun 2021. Pemeringkatan bertujuan untuk:</p>
+                <ul>
+                    <li>Mendorong badan publik meningkatkan kualitas layanan informasi publik</li>
+                    <li>Mengukur tingkat keterbukaan informasi publik pada badan publik</li>
+                    <li>Memberikan apresiasi kepada badan publik yang memiliki komitmen tinggi terhadap keterbukaan informasi</li>
+                    <li>Mendorong inovasi dan digitalisasi layanan informasi publik</li>
+                </ul>
+
+                <div style="background: var(--light-green); padding: 30px; border-radius: 12px; margin: 30px 0; text-align: center;">
+                    <h3 style="color: var(--primary-green); margin-bottom: 15px;">Kategori Pemeringkatan</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">🏆</div>
+                            <strong style="color: var(--primary-green);">INFORMATIF</strong><br>
+                            <small style="color: var(--gray);">Skor ≥ 90</small>
+                        </div>
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">🥇</div>
+                            <strong style="color: var(--gold);">MENUJU INFORMATIF</strong><br>
+                            <small style="color: var(--gray);">Skor 75-89</small>
+                        </div>
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">🥈</div>
+                            <strong style="color: #C0C0C0;">CUKUP INFORMATIF</strong><br>
+                            <small style="color: var(--gray);">Skor 60-74</small>
+                        </div>
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">🥉</div>
+                            <strong style="color: #CD7F32;">KURANG INFORMATIF</strong><br>
+                            <small style="color: var(--gray);">Skor < 60</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Indikator dan Subindikator Penilaian</h2>
+                <p style="margin-bottom: 30px;">Berikut adalah aspek-aspek yang dinilai dalam pemeringkatan keterbukaan informasi publik:</p>
+                
+                <div id="penilaianContainer">
+                    <div class="loading">Memuat data penilaian...</div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Komitmen Kami</h2>
+                <p>Kantor Wilayah Kementerian Agama Provinsi Aceh berkomitmen untuk terus meningkatkan kualitas layanan informasi publik dengan:</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px;">
+                    <div style="background: var(--light-gray); padding: 25px; border-radius: 8px;">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px; text-align: center;">📊</div>
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px; text-align: center;">Transparansi</h4>
+                        <p style="color: var(--gray); text-align: center; font-size: 0.95rem;">Menyediakan informasi publik yang lengkap, akurat, dan mudah diakses</p>
+                    </div>
+
+                    <div style="background: var(--light-gray); padding: 25px; border-radius: 8px;">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px; text-align: center;">⚡</div>
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px; text-align: center;">Responsif</h4>
+                        <p style="color: var(--gray); text-align: center; font-size: 0.95rem;">Merespon permohonan informasi dengan cepat dan tepat waktu</p>
+                    </div>
+
+                    <div style="background: var(--light-gray); padding: 25px; border-radius: 8px;">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px; text-align: center;">💡</div>
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px; text-align: center;">Inovatif</h4>
+                        <p style="color: var(--gray); text-align: center; font-size: 0.95rem;">Mengembangkan layanan digital dan inovasi teknologi informasi</p>
+                    </div>
+
+                    <div style="background: var(--light-gray); padding: 25px; border-radius: 8px;">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px; text-align: center;">🎯</div>
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px; text-align: center;">Akuntabel</h4>
+                        <p style="color: var(--gray); text-align: center; font-size: 0.95rem;">Mempertanggungjawabkan setiap kebijakan dan keputusan kepada publik</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Evaluasi dan Monitoring</h2>
+                <p>Untuk memastikan peningkatan berkelanjutan, kami melakukan:</p>
+                <ul>
+                    <li><strong>Evaluasi Internal:</strong> Dilakukan setiap triwulan untuk mengukur capaian indikator</li>
+                    <li><strong>Survei Kepuasan Publik:</strong> Dilakukan secara berkala untuk mendapatkan umpan balik</li>
+                    <li><strong>Audit Eksternal:</strong> Penilaian oleh Komisi Informasi dan pihak independen</li>
+                    <li><strong>Rapat Koordinasi:</strong> Koordinasi rutin dengan PPID Pembantu dan unit kerja terkait</li>
+                    <li><strong>Pemutakhiran Data:</strong> Update berkala terhadap informasi publik yang tersedia</li>
+                    <li><strong>Pelatihan SDM:</strong> Peningkatan kapasitas petugas layanan informasi</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>Capaian dan Target</h2>
+                
+                <div style="margin: 30px 0;">
+                    <h3 style="color: var(--primary-green); margin-bottom: 20px;">Capaian Tahun 2024</h3>
+                    <div style="background: var(--light-green); padding: 30px; border-radius: 12px;">
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center;">
+                            <div>
+                                <div style="font-size: 3rem; font-weight: bold; color: var(--primary-green); margin-bottom: 10px;">A</div>
+                                <p style="color: var(--gray); font-weight: 600;">Kategori Penilaian</p>
+                                <small style="color: var(--gray);">Menuju Informatif</small>
+                            </div>
+                            <div>
+                                <div style="font-size: 3rem; font-weight: bold; color: var(--primary-green); margin-bottom: 10px;">87.5</div>
+                                <p style="color: var(--gray); font-weight: 600;">Skor Total</p>
+                                <small style="color: var(--gray);">dari 100</small>
+                            </div>
+                            <div>
+                                <div style="font-size: 3rem; font-weight: bold; color: var(--primary-green); margin-bottom: 10px;">245</div>
+                                <p style="color: var(--gray); font-weight: 600;">Permohonan Dilayani</p>
+                                <small style="color: var(--gray);">sepanjang tahun</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin: 30px 0;">
+                    <h3 style="color: var(--primary-green); margin-bottom: 20px;">Target Tahun 2025</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px;">
+                            ✅ Mencapai kategori <strong>INFORMATIF</strong> (skor ≥ 90)
+                        </li>
+                        <li style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px;">
+                            ✅ Meningkatkan waktu respons permohonan informasi menjadi maksimal 7 hari kerja
+                        </li>
+                        <li style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px;">
+                            ✅ Mengembangkan aplikasi mobile untuk layanan informasi publik
+                        </li>
+                        <li style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px;">
+                            ✅ Melakukan digitalisasi 100% dokumen informasi publik
+                        </li>
+                        <li style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px;">
+                            ✅ Meningkatkan kepuasan publik menjadi minimal 90%
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Laporan Layanan Informasi Publik</h2>
+                <p>Laporan tahunan pelaksanaan layanan informasi publik dapat diunduh di bawah ini:</p>
+                
+                <div class="table-container" style="margin-top: 20px;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tahun</th>
+                                <th>Jenis Laporan</th>
+                                <th>Periode</th>
+                                <th>Unduh</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2024</td>
+                                <td>Laporan Tahunan PPID</td>
+                                <td>Januari - Desember 2024</td>
+                                <td><a href="#" class="download-btn">Unduh PDF</a></td>
+                            </tr>
+                            <tr>
+                                <td>2024</td>
+                                <td>Laporan Survei Kepuasan Publik</td>
+                                <td>Triwulan IV 2024</td>
+                                <td><a href="#" class="download-btn">Unduh PDF</a></td>
+                            </tr>
+                            <tr>
+                                <td>2023</td>
+                                <td>Laporan Tahunan PPID</td>
+                                <td>Januari - Desember 2023</td>
+                                <td><a href="#" class="download-btn">Unduh PDF</a></td>
+                            </tr>
+                            <tr>
+                                <td>2023</td>
+                                <td>Hasil Pemeringkatan KIP</td>
+                                <td>Tahun 2023</td>
+                                <td><a href="#" class="download-btn">Unduh PDF</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Partisipasi Publik</h2>
+                <p>Masyarakat dapat berpartisipasi dalam meningkatkan kualitas layanan informasi publik melalui:</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 30px;">
+                    <div style="background: var(--light-green); padding: 25px; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">📝</div>
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px;">Survei Kepuasan</h4>
+                        <p style="color: var(--gray); font-size: 0.95rem; margin-bottom: 15px;">Berikan penilaian terhadap layanan kami</p>
+                        <a href="#" style="background: var(--primary-green); color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; display: inline-block; font-size: 0.9rem;">Isi Survei</a>
+                    </div>
+
+                    <div style="background: var(--light-green); padding: 25px; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">💬</div>
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px;">Saran & Masukan</h4>
+                        <p style="color: var(--gray); font-size: 0.95rem; margin-bottom: 15px;">Sampaikan ide dan kritik membangun</p>
+                        <a href="kontak.html" style="background: var(--primary-green); color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; display: inline-block; font-size: 0.9rem;">Kirim Saran</a>
+                    </div>
+
+                    <div style="background: var(--light-green); padding: 25px; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">🔍</div>
+                        <h4 style="color: var(--primary-green); margin-bottom: 10px;">Monitoring Publik</h4>
+                        <p style="color: var(--gray); font-size: 0.95rem; margin-bottom: 15px;">Pantau pelaksanaan keterbukaan informasi</p>
+                        <a href="informasi.html" style="background: var(--primary-green); color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; display: inline-block; font-size: 0.9rem;">Lihat Data</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>PPID Kanwil Kemenag Aceh</h3>
+                    <p>Kantor Wilayah Kementerian Agama Provinsi Aceh adalah unit vertikal Kementerian Agama di provinsi dan membawahi beberapa kantor kementerian agama di kabupaten dan kota.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <p>📍 Jl. Tengku Abu Lam U No.9, Kp. Baru, Kec. Baiturrahman, Kota Banda Aceh, Aceh</p>
+                    <p>📞 (0651) 22442 – 22412 – 22510</p>
+                    <p>✉️ ppid@aceh.kemenag.go.id</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Jam Layanan</h4>
+                    <p>Senin - Jumat: 08:00 - 16:00 WIB</p>
+                    <p>Istirahat: 12:00 - 13:00 WIB</p>
+                    <p>Website: 24/7</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PPID Kanwil Kemenag Aceh. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

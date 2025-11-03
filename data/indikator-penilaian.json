@@ -1,0 +1,58 @@
+[
+  {
+    "aspek": "Pengelolaan Informasi dan Dokumentasi",
+    "bobot": 25,
+    "indikator": [
+      "SK Penetapan PPID dan PPID Pembantu",
+      "Struktur dan Fungsi PPID ditampilkan",
+      "Dasar hukum layanan informasi tersedia",
+      "SOP dan Alur Layanan Informasi Publik tersedia",
+      "Daftar Informasi Publik (DIP) tersedia dan diperbarui",
+      "Sistem pengelolaan dokumentasi terstruktur",
+      "Petugas informasi memiliki kompetensi memadai",
+      "Sarana dan prasarana layanan informasi tersedia"
+    ]
+  },
+  {
+    "aspek": "Penyediaan dan Pelayanan Informasi",
+    "bobot": 40,
+    "indikator": [
+      "Informasi Berkala tersedia dan diperbarui",
+      "Informasi Serta Merta diumumkan cepat",
+      "Informasi Setiap Saat tersedia dalam format digital",
+      "Layanan Permohonan Informasi Publik tersedia",
+      "Waktu pemberian informasi sesuai ketentuan (maksimal 10 hari)",
+      "Biaya layanan informasi sesuai standar",
+      "Mekanisme keberatan tersedia dan berfungsi",
+      "Respon terhadap permohonan informasi tepat waktu",
+      "Tersedia statistik layanan informasi publik",
+      "Laporan pelaksanaan layanan informasi publik tersedia"
+    ]
+  },
+  {
+    "aspek": "Inovasi dan Digitalisasi Informasi",
+    "bobot": 20,
+    "indikator": [
+      "Website responsif dan interaktif",
+      "Informasi dapat diunduh langsung",
+      "Terdapat sistem database publik",
+      "Integrasi media sosial dan digitalisasi dokumen",
+      "Tersedia layanan informasi berbasis aplikasi mobile",
+      "Penggunaan teknologi untuk mempermudah akses informasi",
+      "Inovasi dalam penyajian data dan informasi",
+      "Sistem tracking permohonan informasi online"
+    ]
+  },
+  {
+    "aspek": "Komitmen dan Penguatan Keterbukaan",
+    "bobot": 15,
+    "indikator": [
+      "Dukungan pimpinan terhadap keterbukaan informasi",
+      "Laporan tahunan PPID tersedia",
+      "Evaluasi dan survei kepuasan publik dilakukan",
+      "Pelatihan peningkatan kapasitas SDM PPID",
+      "Anggaran khusus untuk pengelolaan informasi publik",
+      "Koordinasi rutin antara PPID Utama dan Pembantu"
+    ]
+  }
+]

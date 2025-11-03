@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan - PPID Kanwil Kemenag Aceh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-placeholder">
+                    <img src="images/logo-kemenag.png" alt="Logo Kemenag" style="width: 50px; height: 50px; object-fit: contain;">
+                    </div>
+                    <div class="logo-text">
+                        <h1>PPID</h1>
+                        <p>Kanwil Kemenag Aceh</p>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" id="mainNav">
+                    <a href="index.html">Beranda</a>
+                    <a href="profil.html">Profil</a>
+                    <a href="informasi.html">Informasi Publik</a>
+                    <a href="regulasi.html">Regulasi</a>
+                    <a href="layanan.html" class="active">Layanan</a>
+                    <a href="kontak.html">Kontak</a>
+                    <a href="penilaian.html">Penilaian</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Layanan Informasi Publik</h1>
+            <p>Ajukan permohonan informasi publik secara online</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="content-card">
+                <h2>Alur Layanan Permohonan Informasi Publik</h2>
+                <div style="background: var(--light-gray); padding: 30px; border-radius: 12px; margin: 20px 0;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center;">
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">1️⃣</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 10px;">Mengisi Formulir</h4>
+                            <p style="font-size: 0.9rem; color: var(--gray);">Pemohon mengisi formulir permohonan informasi</p>
+                        </div>
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">2️⃣</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 10px;">Verifikasi</h4>
+                            <p style="font-size: 0.9rem; color: var(--gray);">PPID memverifikasi kelengkapan permohonan</p>
+                        </div>
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">3️⃣</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 10px;">Proses</h4>
+                            <p style="font-size: 0.9rem; color: var(--gray);">Pencarian dan penyiapan informasi (maks. 10 hari kerja)</p>
+                        </div>
+                        <div style="background: var(--white); padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+                            <div style="font-size: 2.5rem; margin-bottom: 10px;">4️⃣</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 10px;">Penyerahan</h4>
+                            <p style="font-size: 0.9rem; color: var(--gray);">Informasi diserahkan kepada pemohon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Formulir Permohonan Informasi Publik</h2>
+                <p style="margin-bottom: 30px; color: var(--gray);">Silakan isi formulir di bawah ini untuk mengajukan permohonan informasi publik. Permohonan Anda akan diproses sesuai dengan ketentuan yang berlaku.</p>
+                
+                <form id="permohonanForm">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap <span style="color: red;">*</span></label>
+                        <input type="text" id="nama" name="nama" required placeholder="Masukkan nama lengkap Anda">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email <span style="color: red;">*</span></label>
+                        <input type="email" id="email" name="email" required placeholder="contoh@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nik">NIK (Nomor Induk Kependudukan) <span style="color: red;">*</span></label>
+                        <input type="text" id="nik" name="nik" required placeholder="16 digit NIK" maxlength="16" pattern="[0-9]{16}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telepon">Nomor Telepon/WhatsApp <span style="color: red;">*</span></label>
+                        <input type="tel" id="telepon" name="telepon" required placeholder="08xxxxxxxxxx">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="alamat">Alamat Lengkap <span style="color: red;">*</span></label>
+                        <textarea id="alamat" name="alamat" required placeholder="Masukkan alamat lengkap Anda"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="jenis_informasi">Jenis Informasi yang Diminta <span style="color: red;">*</span></label>
+                        <select id="jenis_informasi" name="jenis_informasi" required>
+                            <option value="">-- Pilih Jenis Informasi --</option>
+                            <option value="Informasi Berkala">Informasi Berkala</option>
+                            <option value="Informasi Serta Merta">Informasi Serta Merta</option>
+                            <option value="Informasi Setiap Saat">Informasi Setiap Saat</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rincian_informasi">Rincian Informasi yang Dibutuhkan <span style="color: red;">*</span></label>
+                        <textarea id="rincian_informasi" name="rincian_informasi" required placeholder="Jelaskan secara detail informasi yang Anda butuhkan" style="min-height: 150px;"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tujuan">Tujuan Penggunaan Informasi <span style="color: red;">*</span></label>
+                        <textarea id="tujuan" name="tujuan" required placeholder="Jelaskan tujuan Anda meminta informasi ini"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cara_terima">Cara Memperoleh Informasi <span style="color: red;">*</span></label>
+                        <select id="cara_terima" name="cara_terima" required>
+                            <option value="">-- Pilih Cara Penerimaan --</option>
+                            <option value="Melihat/Membaca/Mendengarkan/Mencatat">Melihat/Membaca/Mendengarkan/Mencatat</option>
+                            <option value="Mendapat Salinan Informasi (Hardcopy/Softcopy)">Mendapat Salinan Informasi (Hardcopy/Softcopy)</option>
+                            <option value="Email">Email</option>
+                            <option value="Kurir/Ekspedisi">Kurir/Ekspedisi</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="file_pendukung">Upload File Pendukung (KTP/Surat Kuasa)</label>
+                        <input type="file" id="file_pendukung" name="file_pendukung" accept=".pdf,.jpg,.jpeg,.png">
+                        <small style="color: var(--gray); display: block; margin-top: 5px;">Format: PDF, JPG, PNG. Maksimal 2MB</small>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Kirim Permohonan</button>
+                </form>
+            </div>
+
+            <div class="content-card">
+                <h2>Ketentuan Permohonan Informasi Publik</h2>
+                <ul>
+                    <li>Permohonan informasi publik diajukan secara tertulis melalui formulir online atau langsung ke kantor PPID</li>
+                    <li>Pemohon wajib mencantumkan identitas yang jelas (nama, alamat, nomor telepon)</li>
+                    <li>Pemohon harus menjelaskan informasi yang diminta dengan jelas dan spesifik</li>
+                    <li>PPID akan memberikan tanda bukti penerimaan permohonan</li>
+                    <li>Waktu pemberian informasi paling lambat 10 hari kerja sejak diterimanya permohonan</li>
+                    <li>Waktu dapat diperpanjang paling lama 7 hari kerja dengan pemberitahuan tertulis</li>
+                    <li>Tidak ada biaya untuk permohonan informasi, kecuali biaya penggandaan dan pengiriman</li>
+                    <li>Pemohon berhak mengajukan keberatan jika permohonan ditolak atau tidak ditanggapi</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>Biaya Layanan Informasi</h2>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Jenis Layanan</th>
+                                <th>Keterangan</th>
+                                <th>Biaya</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Permohonan Informasi</td>
+                                <td>Proses permohonan dan pencarian informasi</td>
+                                <td><strong>GRATIS</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Fotokopi (Hitam Putih)</td>
+                                <td>Per lembar</td>
+                                <td>Rp 500</td>
+                            </tr>
+                            <tr>
+                                <td>Fotokopi (Berwarna)</td>
+                                <td>Per lembar</td>
+                                <td>Rp 1.000</td>
+                            </tr>
+                            <tr>
+                                <td>Print (Hitam Putih)</td>
+                                <td>Per lembar</td>
+                                <td>Rp 500</td>
+                            </tr>
+                            <tr>
+                                <td>Print (Berwarna)</td>
+                                <td>Per lembar</td>
+                                <td>Rp 1.000</td>
+                            </tr>
+                            <tr>
+                                <td>CD/DVD</td>
+                                <td>Per keping (termasuk burning)</td>
+                                <td>Rp 10.000</td>
+                            </tr>
+                            <tr>
+                                <td>Flashdisk</td>
+                                <td>Jika diminta pemohon</td>
+                                <td>Sesuai harga pasaran</td>
+                            </tr>
+                            <tr>
+                                <td>Pengiriman</td>
+                                <td>Via pos/kurir</td>
+                                <td>Sesuai tarif pengiriman</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>Pengajuan Keberatan</h2>
+                <p>Pemohon informasi dapat mengajukan keberatan secara tertulis kepada Atasan PPID apabila:</p>
+                <ul>
+                    <li>Permohonan informasi ditolak</li>
+                    <li>Informasi berkala tidak disediakan</li>
+                    <li>Permintaan informasi tidak ditanggapi</li>
+                    <li>Permintaan informasi ditanggapi tidak sebagaimana yang diminta</li>
+                    <li>Permintaan informasi tidak dipenuhi</li>
+                    <li>Pengenaan biaya tidak wajar</li>
+                    <li>Informasi yang diberikan melebihi jangka waktu yang ditentukan</li>
+                </ul>
+                <p><strong>Keberatan diajukan paling lambat 30 hari kerja setelah ditemukannya alasan keberatan.</strong></p>
+            </div>
+
+            <div class="content-card">
+                <h2>Kontak Layanan</h2>
+                <p>Untuk informasi lebih lanjut atau bantuan dalam pengisian formulir, hubungi:</p>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px;">📞 <strong>Telepon:</strong> (0651) 23456</li>
+                    <li style="margin-bottom: 10px;">✉️ <strong>Email:</strong> ppid@aceh.kemenag.go.id</li>
+                    <li style="margin-bottom: 10px;">💬 <strong>WhatsApp:</strong> 0812-3456-7890</li>
+                    <li style="margin-bottom: 10px;">📍 <strong>Alamat:</strong> Jl. T. Nyak Arief No. 134, Banda Aceh</li>
+                    <li style="margin-bottom: 10px;">🕐 <strong>Jam Layanan:</strong> Senin - Jumat, 08:00 - 16:00 WIB</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>PPID Kanwil Kemenag Aceh</h3>
+                    <p>Kantor Wilayah Kementerian Agama Provinsi Aceh adalah unit vertikal Kementerian Agama di provinsi dan membawahi beberapa kantor kementerian agama di kabupaten dan kota.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <p>📍 Jl. Tengku Abu Lam U No.9, Kp. Baru, Kec. Baiturrahman, Kota Banda Aceh, Aceh</p>
+                    <p>📞 (0651) 22442 – 22412 – 22510</p>
+                    <p>✉️ ppid@aceh.kemenag.go.id</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Jam Layanan</h4>
+                    <p>Senin - Jumat: 08:00 - 16:00 WIB</p>
+                    <p>Istirahat: 12:00 - 13:00 WIB</p>
+                    <p>Website: 24/7</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PPID Kanwil Kemenag Aceh. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
